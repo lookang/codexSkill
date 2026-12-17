@@ -205,3 +205,47 @@ After each module, report:
 - Any uncertainty, blocker, or human follow-up required.
 
 For a one-module trial, stop after reporting that module.
+
+
+## Latest completion email style and sender
+
+This section is the current email standard and supersedes the earlier completion-email guidance above.
+
+- When the user asks to send the completion email, set the From address to sls.tfl.etd@gmail.com. Confirm the From field visibly shows this address immediately before sending. Do not send from a personal or alternate account. If the required sender is unavailable, stop before sending and tell the user; do not silently substitute.
+- Use the recipient list supplied in the latest user instruction or approved email template.
+- Suggested subject: CG Admin review — outcomes for [number] submissions ([date]).
+- Use clear visual hierarchy and spacing. Do not put the whole summary in one paragraph. Start with a brief completion sentence, then give one numbered block for each module. Start every block with the decision label in bold (PUBLISHED, RETURNED, or ADMIN REVIEW ONLY), followed by the exact module title and subject/level. Put a direct, descriptive module link on its own line. Add one or two concise sentences describing the action and, for published modules, a specific pedagogical strength or review rationale. For an Admin Review only, state the issue and the action needed from the teacher; state that the module was not returned or published. End with a concise outcome count, then sign off as Lawrence.
+- Insert each actual link as a native clickable hyperlink in Gmail with a readable label such as Open SLS admin record or Open published module preview. Use the direct URL from the live SLS page and confirm it opens the exact module and matches its title/status. Use an admin record link when recipients need to review moderation history; use a learner/public preview when they need to view the published lesson. Label the link type clearly.
+- Verify links for repeated or duplicate titles against the exact SLS record ID. Never guess, reuse an ambiguous URL, or claim a link is verified if it was not opened and checked. If the SLS session or a permission issue prevents verification, keep the link marked as needing verification in the draft, do not send, and report the blocker.
+- Keep the email rationale consistent with the Admin Review and report only actions actually completed. A no-go item stays Admin Review only until a human decides whether to return it. Use RETURNED only for an actually returned record and state the reason.
+
+Suggested layout:
+
+Subject: CG Admin review — outcomes for [number] submissions ([date])
+From: sls.tfl.etd@gmail.com
+To: [recipients from current instruction]
+
+Dear [names],
+
+The review of [number] submissions is complete:
+
+1. PUBLISHED — [exact title] | [subject, level]
+   [Open SLS admin record or published module preview — insert native clickable link]
+   [Action taken and concise pedagogical strength.]
+
+2. RETURNED — [exact title] | [subject, level]
+   [Open returned SLS record — insert native clickable link]
+   [Reason for return.]
+
+3. ADMIN REVIEW ONLY — [exact title] | [subject, level]
+   [Open SLS admin record — insert native clickable link]
+   Issue: [observed issue and location]
+   Teacher action needed: [specific correction/evidence]
+   The module remains pending for human review.
+
+Outcome: [number] published | [number] returned | [number] Admin Review only
+
+Regards,
+Lawrence
+
+In Gmail, apply bold to the status labels and use blank lines to keep each item visually distinct. If native rich-text links are not available, show the complete verified URL on its own line.
