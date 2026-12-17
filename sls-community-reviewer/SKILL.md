@@ -7,12 +7,12 @@ description: "Review SLS Community Gallery submissions and published lessons. Us
 
 ## Choose the correct workflow
 
-Use the current assignment email, the supplied link, and the module status to choose one of two workflows:
+Use the current user task and live SLS status to choose one of two workflows. A historical assignment email or previously shared module link is context only unless the user selects it. For queue work, the active Manage Community Gallery filter defines scope; act only on lessons shown in the requested Pending Review filter. Do not review Featured or future-dated lessons as substitutes for pending submissions:
 
 1. **Admin screening:** A module is Pending Review in Manage Community. Check safety, copyright, completeness, metadata, and teaching quality. If it passes, make only safe minor edits, post an evidence-based Admin Review, and publish/feature it when the task asks for this review workflow. If a no-go issue is present, post an Admin Review for human follow-up only.
 2. **Teacher Review:** A published/Featured module is assigned for pedagogical review. Do not run the pending-submission workflow or publish it again. Review the learning design, post a specific Teacher Review, and upvote only when the module is pedagogically aligned. If a no-go issue is found, leave an Admin Review for human follow-up and do not upvote or change the module status.
 
-Follow the exact module or queue link supplied. If none is specified, start with the earliest Pending Review item. For a first/trial run, review one module and report before continuing. Check the current page for the module status, existing Teacher Review, and upvote so an old assignment is not duplicated.
+For a Pending Review queue, start with the earliest submission and proceed sequentially through the number of openable items requested by the user; stop after one only when the user asks for a one-item trial. When titles repeat or a similarity warning appears, compare record identifiers and actual accessible content; the warning alone does not prove duplication. Keep openable records separate unless they are confirmed duplicates, and note an access-disabled row as a blocker without inferring its content. For Teacher Review, use only the exact Featured item(s) selected in the current task. Check current status, existing Teacher Review, and upvote so work is not duplicated. 
 
 ## Core rules
 
